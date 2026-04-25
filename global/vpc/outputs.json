@@ -1,0 +1,40 @@
+{
+  "eks_security_group_id": {
+    "sensitive": false,
+    "type": "string",
+    "value": "sg-06fd20d0c5323bfd3"
+  },
+  "private_subnet_ids": {
+    "sensitive": false,
+    "type": [
+      "tuple",
+      [
+        "string",
+        "string"
+      ]
+    ],
+    "value": [
+      "subnet-0d70595380a5f9d33",
+      "subnet-04ae8d4491ca31468"
+    ]
+  },
+  "public_subnet_ids": {
+    "sensitive": false,
+    "type": [
+      "tuple",
+      [
+        "string",
+        "string"
+      ]
+    ],
+    "value": [
+      "subnet-0b51e60b59de263c9",
+      "subnet-0f414dd70f0448b76"
+    ]
+  },
+  "vpc_id": {
+    "sensitive": false,
+    "type": "string",
+    "value": "vpc-019f68c5cfaef4cdb"
+  }
+}

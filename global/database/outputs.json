@@ -1,0 +1,7 @@
+{
+  "aurora_endpoint": {
+    "sensitive": false,
+    "type": "string",
+    "value": "url-shortener-cluster.cluster-cfu4aim2kyvj.us-east-1.rds.amazonaws.com"
+  }
+}

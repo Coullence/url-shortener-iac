@@ -1,0 +1,7 @@
+{
+  "bastion_instance_id": {
+    "sensitive": false,
+    "type": "string",
+    "value": "i-0b22dcc7ea762bde1"
+  }
+}
