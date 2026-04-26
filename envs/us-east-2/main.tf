@@ -82,3 +82,12 @@ resource "aws_rds_cluster_instance" "secondary" {
   engine         = "aurora-postgresql"
   engine_version = "15.4"
 }
+
+# ALB Controller
+module "alb_controller" {
+  source  = "terraform-aws-modules/eks/aws//modules/aws-load-balancer-controller"
+  version = "~> 20.0"
+
+  cluster_name = module.eks.cluster_name
+  vpc_id       = module.vpc.vpc_id
+}

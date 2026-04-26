@@ -1,0 +1,5 @@
+aws ssm start-session \
+  --target i-0b22dcc7ea762bde1 \
+  --region us-east-1 \
+  --document-name AWS-StartPortForwardingSessionToRemoteHost \
+  --parameters '{"host":["url-shortener-cluster.cluster-cfu4aim2kyvj.us-east-1.rds.amazonaws.com"],"portNumber":["5432"],"localPortNumber":["5432"]}'
